@@ -4,7 +4,7 @@
 # Created: 1993-05-16
 # Public domain
 
-# $Id: mkinstalldirs,v 1.1 2001/08/13 05:20:59 rweather Exp $
+# $Id: mkinstalldirs,v 1.1.1.1 2001/08/13 05:20:59 rweather Exp $
 
 errstatus=0
 

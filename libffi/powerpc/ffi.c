@@ -3,7 +3,7 @@
    
    PowerPC Foreign Function Interface 
 
-   $Id: ffi.c,v 1.1 2001/08/13 05:24:44 rweather Exp $
+   $Id: ffi.c,v 1.1.1.1 2001/08/13 05:24:44 rweather Exp $
 
    Permission is hereby granted, free of charge, to any person obtaining
    a copy of this software and associated documentation files (the
